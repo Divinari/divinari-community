@@ -25,7 +25,7 @@
 |---|---|---|
 | [`Divinari/divinari-community`](https://github.com/Divinari/divinari-community) *(this repo)* | Community onboarding, governance, reviewer handbooks, preservation ethics, partnerships & public roadmap | **CC BY 4.0** (Docs) |
 | [`Divinari/divinari-developer-resources`](https://github.com/Divinari/divinari-developer-resources) | Draft 2020-12 JSON Schemas, clean-room specifications & standalone Python validation CLI | **Apache 2.0** (Schemas/Code) |
-| [`Divinari/divinari-language-resources`](https://github.com/Divinari/divinari-language-resources) | Structured community linguistic datasets, grammar notes, IPA guides & regional variant documentation | **CC BY 4.0** (Data/Docs) |
+| [`Divinari/divinari-language-resources`](https://github.com/Divinari/divinari-language-resources) | All `106` clean-room language scaffolds, linguistic datasets, grammar notes, IPA guides & regional variant documentation | **CC BY 4.0** (Data/Docs) |
 
 ---
 
