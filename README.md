@@ -39,6 +39,18 @@
 
 ---
 
+## Featured Free Language & Linguistic Resources
+
+Free interactive tools, guides, and bilingual dictionaries published by Divinari for learners, educators, and heritage communities:
+
+| Category | Links |
+|---|---|
+| **Dictionary & Bilingual Translators** | [Multilingual Dictionary](https://divinari.app/tools/dictionary/) • [English ↔ Ibanag](https://divinari.app/tools/dictionary/pairs/english-to-ibanag/) • [English ↔ Aklanon](https://divinari.app/tools/dictionary/pairs/english-to-aklanon/) • [English ↔ Ilocano](https://divinari.app/tools/dictionary/pairs/english-to-ilocano/) • [English ↔ Hiligaynon](https://divinari.app/tools/dictionary/pairs/english-to-hiligaynon/) |
+| **Language & Heritage Guides** | [Ibanag Language Guide](https://divinari.app/languages/ibanag/) • [Bisayan / Visayan Languages Complete Guide](https://divinari.app/blog/visayan-dialects/) • [Hebrew Course](https://divinari.app/languages/hebrew/) • [Swahili Course](https://divinari.app/languages/swahili/) • [Okinawan Guide](https://divinari.app/languages/okinawan/) |
+| **Interactive Tools** | [Baybayin Converter](https://divinari.app/tools/baybayin/) • [Verb & Affix Explorer](https://divinari.app/tools/verbs/) • [Cultural Heritage Showcases](https://divinari.app/heritage/) |
+
+---
+
 ## Licensing, Trademarks & Security
 
 - Documentation in this repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** ([LICENSE](./LICENSE)).
