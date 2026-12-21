@@ -1,6 +1,9 @@
 # Authentic Backlink & Community Outreach Kit
 
-Ready-to-use, value-first templates for earning genuine citations, university resource-list links, open-source directory listings, and community shares — **no spam, no link schemes, and no fake reviews**.
+> **Status: HOLD ALL EXTERNAL OUTREACH UNTIL AFTER THE MOBILE APP LAUNCH (`v*` store release).**
+> Prepare contacts and keep templates updated here, and begin sending from `adam.blansett@divinari.app` only after the iOS & Android apps are live in the stores.
+
+Ready-to-use, value-first templates for earning genuine citations, university resource-list links, church/faith-community shares, open-source directory listings, and community shares — **no spam, no link schemes, and no fake reviews**.
 
 > **Target High-Impact Free Resources (Dec 2026 GSC Audit):**
 > - **Ibanag Language Guide (+578% breakout):** `https://divinari.app/languages/ibanag/`
@@ -54,7 +57,40 @@ support@divinari.app
 
 ---
 
-## 2. Open-Source "Awesome" Lists & Developer Directories
+## 2. Churches & Faith Communities
+
+**Target communities (verify pastor, youth/family ministry, or parish office email before sending — after mobile app launch):**
+- Filipino-American & Visayan/Ilocano parish ministries and fellowships across the US
+- Bilingual / multicultural churches (Spanish, Korean, Chinese, Vietnamese, Tagalog, Cebuano, Indigenous heritage congregations)
+- Missions, Bible-study, and heritage-language youth/family cohorts
+
+**Email Template:**
+```text
+Subject: Free heritage-language learning & family faith resources for your congregation
+
+Hello [Pastor / Ministry Team / Name],
+
+I'm reaching out from Divinari — a small faith-rooted language learning platform built to help families, youth, and diaspora communities reconnect with their heritage languages (including 37 Philippine languages, Spanish, and 15+ Indigenous North American languages).
+
+Once our mobile app launches, we'd love to share our completely free, non-gated web resources with any families, small groups, or youth ministries in your congregation who may find them encouraging:
+
+- Free Multilingual Dictionary & Audio (133 languages, no login): https://divinari.app/tools/dictionary/
+- Family Heritage Cook-Alongs & Recipes: https://divinari.app/heritage/cook-alongs/
+- Complete Bisayan / Visayan Languages Guide: https://divinari.app/blog/visayan-dialects/
+- 68-Language Verb Explorer & Baybayin Script Converter: https://divinari.app/tools/baybayin/
+- Optional Public Domain Bible reading tracks (for churches and learners who want scripture paired with language study)
+
+There's no cost or obligation — if this could bless grandparents, parents, and kids learning together in your church (or if anyone in your community has feedback on regional phrasing or dialect accuracy), I'd be glad to hear from you.
+
+Grace and peace,
+Adam Blansett
+Founder, Divinari LLC
+support@divinari.app
+```
+
+---
+
+## 3. Open-Source "Awesome" Lists & Developer Directories
 
 **Target repositories (open a single polite PR matching each repo's `CONTRIBUTING.md`):**
 - `awesome-linguistics` / computational linguistics directories
@@ -72,7 +108,7 @@ support@divinari.app
 
 ---
 
-## 3. Heritage & Language Learner Community Posts
+## 4. Heritage & Language Learner Community Posts
 
 **Communities (always check subreddit/group self-promotion rules first & contribute genuinely):**
 - `r/Tagalog`, `r/Philippines`, `r/languagelearning`, `r/FilipinoHeritage`
@@ -96,7 +132,7 @@ support@divinari.app
 
 ---
 
-## 4. Verified Customer Review Flywheel Checklist (Google Product Snippets)
+## 5. Verified Customer Review Flywheel Checklist (Google Product Snippets)
 
 Google Search Console currently reports `174` valid Product Snippets with non-critical `Missing field "aggregateRating"` / `"review"` notices because the shop is newly launched. **Never add fake or incentivized reviews.**
 
