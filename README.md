@@ -31,11 +31,11 @@
 
 ## Repository Directory
 
-- `community/` — [Onboarding](./community/onboarding.md), [Recognition Policy](./community/recognition-policy.md), and [Contact Directory](./community/contact-directory.md)
+- `community/` — [Onboarding](./community/onboarding.md), [Recognition Policy](./community/recognition-policy.md), [Contributor Recognition Directory](./community/CONTRIBUTOR_RECOGNITION_DIRECTORY.md), and [Contact Directory](./community/contact-directory.md)
 - `language-preservation/` — [Heritage Charter](./language-preservation/heritage-charter.md), [Indigenous Data Ethics](./language-preservation/indigenous-data-ethics.md), and [Endangered Scripts](./language-preservation/endangered-scripts.md)
-- `volunteer-guidelines/` — [Native Reviewer Handbook](./volunteer-guidelines/native-reviewer-handbook.md), [Translation Standards](./volunteer-guidelines/translation-standards.md), and [Audio Contributor Guide](./volunteer-guidelines/audio-contributor-guide.md)
-- `partnerships/`, `churches/`, `ngos/`, `missionaries/`, `universities/` — Sector guides and mutual-respect inquiry frameworks
-- `governance/` & `roadmap/` — [Governance](./governance/GOVERNANCE.md), [Decision-Making](./governance/decision-making.md), [Public Roadmap](./roadmap/PUBLIC_ROADMAP.md), and [Completed vs. Planned](./roadmap/completed-vs-planned.md)
+- `volunteer-guidelines/` — [Native Reviewer Handbook](./volunteer-guidelines/native-reviewer-handbook.md), [Language Lead Callouts](./volunteer-guidelines/LANGUAGE_LEAD_CALLOUTS.md), [Translation Standards](./volunteer-guidelines/translation-standards.md), and [Audio Contributor Guide](./volunteer-guidelines/audio-contributor-guide.md)
+- `partnerships/`, `churches/`, `ngos/`, `missionaries/`, `universities/` — Sector guides, [Institutional Pilot One-Pager](./partnerships/INSTITUTIONAL_PILOT_ONE_PAGER.md), and mutual-respect inquiry frameworks
+- `governance/` & `roadmap/` — [Governance](./governance/GOVERNANCE.md), [Decision-Making](./governance/decision-making.md), [Public Roadmap](./roadmap/PUBLIC_ROADMAP.md), [Completed vs. Planned](./roadmap/completed-vs-planned.md), [Quarterly Report Template](./roadmap/QUARTERLY_REPORT_TEMPLATE.md), and [2026 Q4 Report](./roadmap/reports/2026-Q4-preservation-report.md)
 
 ---
 
